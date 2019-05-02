@@ -4,6 +4,32 @@
 * [Office Deployment Tool](https://www.microsoft.com/en-us/download/details.aspx?id=49117)
 * [Herramienta de personalización de Office](https://config.office.com/)
 
+# Canales de actualización
+* Canal mensual (anteriormente Canal actual): 
+```
+CDNBaseUrl = http://officecdn.microsoft.com/pr/492350f6-3a01-4f97-b9c0-c7c6ddf67d60
+```
+* Canal semianual (anteriormente Canal diferido:):
+```
+CDNBaseUrl = http://officecdn.microsoft.com/pr/7ffbc6bf-bc32-4f92-8982-f9dd17fd3114
+```
+* Canal mensual (dirigido) (anteriormente First Release para Canal actual):
+```
+CDNBaseUrl = http://officecdn.microsoft.com/pr/64256afe-f5d9-4f86-8936-8840a6a4f5be
+```
+* Canal semianual (dirigido) (anteriormente Primera versión de Canal diferido):
+```
+CDNBaseUrl = http://officecdn.microsoft.com/pr/b8f9b850-328d-4355-9145-c59439a0c4cf
+```
+
+Fuente: 
+* [Cambiar el canal de actualización después de permitir que los clientes de Office 365 reciban actualizaciones de Configuration Manager](https://docs.microsoft.com/es-es/sccm/sum/deploy-use/manage-office-365-proplus-updates#change-the-update-channel-after-you-enable-office-365-clients-to-receive-updates-from-configuration-manager)
+
+# Consulta del canal de actualización
+Desde PowerShell podemos consultar el canal de actualización así:
+```powershell
+Get-ItemPropertyValue -Path "hklm:\SOFTWARE\Microsoft\Office\ClickToRun\Configuration\" -Name "CDNBaseUrl"
+```
 
 # Enlaces
 * [Historial de actualizaciones de Office 365 ProPlus (ordenado por fecha)](https://docs.microsoft.com/es-es/officeupdates/update-history-office365-proplus-by-date)
