@@ -25,7 +25,7 @@ CDNBaseUrl = http://officecdn.microsoft.com/pr/b8f9b850-328d-4355-9145-c59439a0c
 Fuente: 
 * [Cambiar el canal de actualización después de permitir que los clientes de Office 365 reciban actualizaciones de Configuration Manager](https://docs.microsoft.com/es-es/sccm/sum/deploy-use/manage-office-365-proplus-updates#change-the-update-channel-after-you-enable-office-365-clients-to-receive-updates-from-configuration-manager)
 
-# Consulta del canal de actualización
+# Consultar el canal de actualización
 Desde PowerShell podemos consultar el canal de actualización así:
 ```powershell
 Get-ItemPropertyValue -Path "hklm:\SOFTWARE\Microsoft\Office\ClickToRun\Configuration\" -Name "CDNBaseUrl"
