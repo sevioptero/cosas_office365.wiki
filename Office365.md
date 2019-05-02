@@ -35,3 +35,5 @@ Get-ItemPropertyValue -Path "hklm:\SOFTWARE\Microsoft\Office\ClickToRun\Configur
 * [Historial de actualizaciones de Office 365 ProPlus (ordenado por fecha)](https://docs.microsoft.com/es-es/officeupdates/update-history-office365-proplus-by-date)
 * [Información general de los canales de actualización para Office 365 ProPlus](https://docs.microsoft.com/es-es/deployoffice/overview-of-update-channels-for-office-365-proplus)
 * [Historial de actualizaciones de Office para Mac](https://docs.microsoft.com/es-es/officeupdates/update-history-office-for-mac)
+* [Why am I not getting the latest updates for Office 365, Outlook 2019 or Outlook 2016?](https://www.msoutlook.info/question/office-update-channels)
+* [Switching between Office 365 for Business, Office Insider and Office Insider Fast without re-installing](https://www.msoutlook.info/question/office-365-for-business-office-insider-fast-builds)
