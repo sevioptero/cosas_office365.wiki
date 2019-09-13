@@ -29,13 +29,12 @@ El CPC6128 puede ejecutar todos los programas disponibles en disco para los sist
 
 AMSOFT agradecerá el envío de comentarios y sugerencias relativos a este manual y al producto en él descrito. 
 
-<center>
-Toda la correspondencia se debe dirigir a <br />
-AMSOFT<br />
+<p align="center">Toda la correspondencia se debe dirigir a </p>
+<p align="center">AMSOFT<br />
 Aravaca, 22<br />
 28040 Madrid <br />
 España <br />
-</center>
+</p>
 
 Toda reparación u operación de mantenimiento de este producto debe ser confiada a los distribuidores autorizados de AMSOFT. Ni AMSOFT ni AMSTRAD pueden aceptar ninguna responsabilidad derivada del daño o pérdida que se pueda ocasionar como resultado de reparaciones efectuadas por personal no autorizado. El objetivo de este manual no es sino servir de ayuda al usuario en la utilización del producto; por consiguiente, AMSTRAD y AMSOFT quedan eximidos de responsabilidad por el daño o pérdida a que pueda dar lugar la utilización de la información aquí publicada o la incorrecta utilización del producto. 
 
