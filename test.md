@@ -38,7 +38,7 @@ España <br />
 
 Toda reparación u operación de mantenimiento de este producto debe ser confiada a los distribuidores autorizados de AMSOFT. Ni AMSOFT ni AMSTRAD pueden aceptar ninguna responsabilidad derivada del daño o pérdida que se pueda ocasionar como resultado de reparaciones efectuadas por personal no autorizado. El objetivo de este manual no es sino servir de ayuda al usuario en la utilización del producto; por consiguiente, AMSTRAD y AMSOFT quedan eximidos de responsabilidad por el daño o pérdida a que pueda dar lugar la utilización de la información aquí publicada o la incorrecta utilización del producto. 
 
-<center>
+<p align="center">
 Dr. LOGO, CP/M, CP/M Plus, GSX y DR Graph son marcas registradas de<br />
 Digital Research Inc.<br />
 Z80 es marca registrada de Zilog Inc.<br />
@@ -60,5 +60,5 @@ Edición española producida por<br />
 Vector Ediciones <br />
 AMSTRAD es marca registrada de AMSTRAD Consumer Electronics plc<br />
 Queda estrictamente prohibido utilizar la marca y la palabra AMSTRAD sin la debida autorización<br />
-<center>
+</p>
 
