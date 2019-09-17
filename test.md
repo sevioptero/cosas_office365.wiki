@@ -112,7 +112,7 @@ USTED RECONOCE QUE HA LEÍDO ESTE CONTRATO, QUE LO ENTIENDE Y QUE ESTÁ DE ACUER
 
 ***
 
-&#9664; [Apéndices](A00./%20Apéndices)   /  [Índice](0.03. Contenido)  /   [Apéndice 2. Léxico inglés-castellano y glosario](A02. Léxico inglés-castellano y glosario) &#9654;
+&#9664; [Apéndices](A00./%20Apéndices)   /  [Índice](0.03./%20Contenido)  /   [Apéndice 2. Léxico inglés-castellano y glosario](A02./%20Léxico/%20inglés-castellano/%20y/%20glosario) &#9654;
 
 ***
 
