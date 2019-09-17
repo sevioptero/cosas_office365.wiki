@@ -36,7 +36,7 @@
 
 ### A
 
-| <img width="800"/>                    |                                                              |
+| <img width="500"/>                    |                                                              |
 | ----------------------------------- | -----------------------------------------------------------: |
 | \|A                                 | [1](1.07.-Grábelo-en-disco#a-y-b), [2](1.10.-Introducción-a-los-sistemas-operativos-AMSDOS-y-CPM#qué-es-amsdos), [3](5.01.-AMSDOS#resumen-de-las-órdenes-externas-de-amsdos) |
 | ABS                                 | [1](3.01_Lista_completa_de_las_palabras_clave_del_BASIC_de_AMSTRAD#abs) |
