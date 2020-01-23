@@ -5,3 +5,4 @@
 * [SuneThomsenDK/Update-Office](https://github.com/SuneThomsenDK/Update-Office)
 * [Herramientas para administrar la activación por volumen de Office](https://docs.microsoft.com/es-es/deployoffice/vlactivation/tools-to-manage-volume-activation-of-office)
 * [Cambie el canal de actualización de Office 365 ProPlus en los dispositivos de su organización](https://docs.microsoft.com/es-es/deployoffice/change-update-channels)
+* [Administrative Template files (ADMX/ADML) and Office Customization Tool for Office 365 ProPlus, Office 2019, and Office 2016](https://www.microsoft.com/en-us/download/details.aspx?id=49030)
