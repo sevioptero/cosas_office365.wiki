@@ -13,3 +13,4 @@
 * [Historial de actualizaciones de Office 365 ProPlus](https://docs.microsoft.com/es-es/officeupdates/update-history-office365-proplus-by-date)
 * [Microsoft 365 licensing diagrams](https://github.com/AaronDinnage/Licensing/)
 * [Opciones de configuración de la Herramienta de implementación de Office](https://docs.microsoft.com/es-es/deployoffice/configuration-options-for-the-office-2016-deployment-tool)
+* [Plan de desarrollo de Microsoft 365 (roadmap)](https://www.microsoft.com/es-es/microsoft-365/roadmap)
