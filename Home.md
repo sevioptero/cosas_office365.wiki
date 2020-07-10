@@ -1,7 +1,3 @@
-# Office Deployment Tool
-* [Office Deployment Tool Download](https://www.microsoft.com/en-us/download/details.aspx?id=49117)
-* [Historial de versiones de la Herramienta de implementación de Office](https://docs.microsoft.com/es-es/officeupdates/odt-release-history)
-* [config.office.com](https://config.office.com/)
 
 # Enlaces
 * [Security baseline for Office 365 ProPlus (v1908, Sept 2019) - FINAL](https://techcommunity.microsoft.com/t5/Microsoft-Security-Baselines/Security-baseline-for-Office-365-ProPlus-v1908-Sept-2019-FINAL/ba-p/873084)
