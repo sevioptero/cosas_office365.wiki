@@ -10,3 +10,4 @@
 * [Microsoft 365 licensing diagrams](https://github.com/AaronDinnage/Licensing/)
 * [Opciones de configuración de la Herramienta de implementación de Office](https://docs.microsoft.com/es-es/deployoffice/configuration-options-for-the-office-2016-deployment-tool)
 * [Plan de desarrollo de Microsoft 365 (roadmap)](https://www.microsoft.com/es-es/microsoft-365/roadmap)
+* [Deploy Microsoft 365 Apps with “no content”](https://msendpointmgr.com/2020/08/07/deploy-microsoft-365-apps-with-no-content/)
