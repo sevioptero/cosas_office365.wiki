@@ -3,6 +3,7 @@ Contenido:
 * [Implementar Office 365](#implementar-office-365)
 * [Canales de actualización](#canales-de-actualización)
 * [Licencias](#licencias)
+* [Labs](#labs)
 * [Enlaces](#enlaces)
 
 ***
@@ -44,6 +45,8 @@ Get-ItemPropertyValue -Path "hklm:\SOFTWARE\Microsoft\Office\ClickToRun\Configur
 * [Información general sobre la activación en equipos compartidos de Aplicaciones de Microsoft 365](https://docs.microsoft.com/es-es/deployoffice/overview-shared-computer-activation)
 * [Licencias basadas en dispositivos para las aplicaciones de Microsoft 365 para empresas](https://docs.microsoft.com/es-es/deployoffice/device-based-licensing)
 
+# Labs
+* [Create free Office 365 test sandbox tenant](https://www.youtube.com/watch?v=h2BwRXxupC8)
 
 # Enlaces
 * [Historial de actualizaciones de Office 365 ProPlus (ordenado por fecha)](https://docs.microsoft.com/es-es/officeupdates/update-history-office365-proplus-by-date)
