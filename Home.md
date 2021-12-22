@@ -11,3 +11,7 @@
 * [Opciones de configuración de la Herramienta de implementación de Office](https://docs.microsoft.com/es-es/deployoffice/configuration-options-for-the-office-2016-deployment-tool)
 * [Plan de desarrollo de Microsoft 365 (roadmap)](https://www.microsoft.com/es-es/microsoft-365/roadmap)
 * [Deploy Microsoft 365 Apps with “no content”](https://msendpointmgr.com/2020/08/07/deploy-microsoft-365-apps-with-no-content/)
+
+# Deployment
+* [Deploying Office 365 ProPlus Like a Pro - Part 1](https://www.youtube.com/watch?v=bnOJ934ds6c)
+* [Deploying Office 365 ProPlus Like a Pro - Part 2](https://www.youtube.com/watch?v=r4V4FwNTHo0)
